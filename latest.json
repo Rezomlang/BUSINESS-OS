@@ -1,0 +1,9 @@
+{
+  "version": "1.1.20",
+  "notes": "Fixed home layout rows, activation-first gate with Telegram sign-in, Custom plan, visible update indicator and version cache cleanup",
+  "winUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.20/Business-OS-Desktop-v1.1.20-SETUP.exe",
+  "winSha256": "c16965d25083f44e48235447dddbbd7d3796d9b81d76cfcc5e498938a3413c3a",
+  "winName": "Business-OS-Desktop-v1.1.20-SETUP.exe",
+  "androidUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.20/Business-OS-Android-v1.1.20.apk",
+  "androidSha256": "e202e6f5cf5e4a1f270f3a3708fce114bbad489238af0b364f7728adf417b18d"
+}
