@@ -1,9 +1,9 @@
 {
-  "version": "1.1.20",
-  "notes": "Fixed home layout rows, activation-first gate with Telegram sign-in, Custom plan, visible update indicator and version cache cleanup",
-  "winUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.20/Business-OS-Desktop-v1.1.20-SETUP.exe",
-  "winSha256": "c16965d25083f44e48235447dddbbd7d3796d9b81d76cfcc5e498938a3413c3a",
-  "winName": "Business-OS-Desktop-v1.1.20-SETUP.exe",
-  "androidUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.20/Business-OS-Android-v1.1.20.apk",
-  "androidSha256": "e202e6f5cf5e4a1f270f3a3708fce114bbad489238af0b364f7728adf417b18d"
+  "version": "1.2.5",
+  "notes": "حدود أجهزة لكل باقة، منصة مسموحة لكل كود (ويندوز/أندرويد)، نوع الجهاز يظهر للمالك، إيقاف فوري من اللوحة، أذان يعمل والتطبيق مغلق، زر تنزيل تحديث في الشريط السفلي، نسخ تليجرام تلقائي مجدول، وصياغة حسب وضع الطالب/المنزل",
+  "winUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.2.5/Business-OS-Desktop-SETUP-v1.2.5.exe",
+  "winSha256": "2bb30d4338c0db96605b58b873c256818fafefb53984d1df8ac89993b71e2277",
+  "winName": "Business-OS-Desktop-SETUP-v1.2.5.exe",
+  "androidUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.2.5/Business-OS-Android-v1.2.5.apk",
+  "androidSha256": "c1d24decc28ae5d0a4cc858708bbad102a995a64878431d2c45e2b1378508893"
 }
