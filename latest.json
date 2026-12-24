@@ -1,9 +1,9 @@
 {
-  "version": "1.2.5",
-  "notes": "حدود أجهزة لكل باقة، منصة مسموحة لكل كود (ويندوز/أندرويد)، نوع الجهاز يظهر للمالك، إيقاف فوري من اللوحة، أذان يعمل والتطبيق مغلق، زر تنزيل تحديث في الشريط السفلي، نسخ تليجرام تلقائي مجدول، وصياغة حسب وضع الطالب/المنزل",
-  "winUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.2.5/Business-OS-Desktop-SETUP-v1.2.5.exe",
-  "winSha256": "2bb30d4338c0db96605b58b873c256818fafefb53984d1df8ac89993b71e2277",
-  "winName": "Business-OS-Desktop-SETUP-v1.2.5.exe",
-  "androidUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.2.5/Business-OS-Android-v1.2.5.apk",
-  "androidSha256": "c1d24decc28ae5d0a4cc858708bbad102a995a64878431d2c45e2b1378508893"
+  "version": "1.1.22",
+  "notes": "صفحة باقات جديدة في الإعدادات، إعدادات مرتبة بلا تكرار، شريط حالة سفلي فوق قائمة أندرويد مع أيقونات اتصال تيليجرام وإنترنت حية، حجم عرض قابل للتعديل، نافذة تحديثات احترافية مع شريط تنزيل",
+  "winUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.22/Business-OS-Desktop-SETUP-v1.1.22.exe",
+  "winSha256": "b6bc86a16176bb286c6c4ec4dc98c3335f2a1f86b9600f6398287867678ed7c1",
+  "winName": "Business-OS-Desktop-SETUP-v1.1.22.exe",
+  "androidUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.22/Business-OS-Android-v1.1.22.apk",
+  "androidSha256": "6ee0fc27432b61497dd73e36185f1a15f15cb69b387fb2d40005271da729c6e6"
 }
