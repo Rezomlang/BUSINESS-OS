@@ -1,9 +1,9 @@
 {
-  "version": "1.1.22",
-  "notes": "صفحة باقات جديدة في الإعدادات، إعدادات مرتبة بلا تكرار، شريط حالة سفلي فوق قائمة أندرويد مع أيقونات اتصال تيليجرام وإنترنت حية، حجم عرض قابل للتعديل، نافذة تحديثات احترافية مع شريط تنزيل",
-  "winUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.22/Business-OS-Desktop-SETUP-v1.1.22.exe",
-  "winSha256": "b6bc86a16176bb286c6c4ec4dc98c3335f2a1f86b9600f6398287867678ed7c1",
-  "winName": "Business-OS-Desktop-SETUP-v1.1.22.exe",
-  "androidUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.22/Business-OS-Android-v1.1.22.apk",
-  "androidSha256": "6ee0fc27432b61497dd73e36185f1a15f15cb69b387fb2d40005271da729c6e6"
+  "version": "1.1.23",
+  "notes": "إصلاح جذري لحد استخدام الكود: الكود يُسجَّل في السيرفر بتوقيعه عند التفعيل حتى بدون تيليجرام، استخدام واحد ينتهي به الكود، والحد بعدد الأجهزة فقط على أي منصة",
+  "winUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.23/Business-OS-Desktop-SETUP-v1.1.23.exe",
+  "winSha256": "d5da3606b398b81d78ee694f772046ccc979658bdea7cc96bd1350642f8aee6b",
+  "winName": "Business-OS-Desktop-SETUP-v1.1.23.exe",
+  "androidUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.23/Business-OS-Android-v1.1.23.apk",
+  "androidSha256": "ca3f5d73f8e90b7cb6378ae7e1dffff4526ef24098a2b99cff59be7c29b48a64"
 }
