@@ -1,9 +1,9 @@
 {
-  "version": "1.1.23",
-  "notes": "إصلاح جذري لحد استخدام الكود: الكود يُسجَّل في السيرفر بتوقيعه عند التفعيل حتى بدون تيليجرام، استخدام واحد ينتهي به الكود، والحد بعدد الأجهزة فقط على أي منصة",
-  "winUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.23/Business-OS-Desktop-SETUP-v1.1.23.exe",
-  "winSha256": "d5da3606b398b81d78ee694f772046ccc979658bdea7cc96bd1350642f8aee6b",
-  "winName": "Business-OS-Desktop-SETUP-v1.1.23.exe",
-  "androidUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.23/Business-OS-Android-v1.1.23.apk",
-  "androidSha256": "ca3f5d73f8e90b7cb6378ae7e1dffff4526ef24098a2b99cff59be7c29b48a64"
+  "version": "1.1.24",
+  "notes": "استيراد إكسل ذكي إلى الأصناف والأطراف والمصروفات مع اختيار الوجهة يدويًا، إصلاح المؤذن الأوفلاين (مدينة افتراضية ونافذة أوسع ومراقب ويندوز يعمل من داخل التطبيق)، بوابات باقات كاملة بأقفال في القائمة والثيمات",
+  "winUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.24/Business-OS-Desktop-SETUP-v1.1.24.exe",
+  "winSha256": "aef078dd7c020988102b99119e7e3d46e214b12728ee967e73e06186e7ae64d5",
+  "winName": "Business-OS-Desktop-SETUP-v1.1.24.exe",
+  "androidUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.24/Business-OS-Android-v1.1.24.apk",
+  "androidSha256": "027c6ba5291507bf6616437981278acc67e3fbef58f412a032a26ddd44dd5006"
 }
