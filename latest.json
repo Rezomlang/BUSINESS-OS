@@ -1,9 +1,9 @@
 {
-  "version": "1.1.24",
-  "notes": "استيراد إكسل ذكي إلى الأصناف والأطراف والمصروفات مع اختيار الوجهة يدويًا، إصلاح المؤذن الأوفلاين (مدينة افتراضية ونافذة أوسع ومراقب ويندوز يعمل من داخل التطبيق)، بوابات باقات كاملة بأقفال في القائمة والثيمات",
-  "winUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.24/Business-OS-Desktop-SETUP-v1.1.24.exe",
-  "winSha256": "aef078dd7c020988102b99119e7e3d46e214b12728ee967e73e06186e7ae64d5",
-  "winName": "Business-OS-Desktop-SETUP-v1.1.24.exe",
-  "androidUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.24/Business-OS-Android-v1.1.24.apk",
-  "androidSha256": "027c6ba5291507bf6616437981278acc67e3fbef58f412a032a26ddd44dd5006"
+  "version": "1.1.25",
+  "notes": "كود التفعيل مخفي بزر عين، زر اشتراك دوّار بألوان الثيم بلا ذهبي، إغلاق بوابة المساحات على الباقات غير المسموحة، إعدادات موحّدة في صفحة واحدة بلا تكرار، دبوس ومفاتيح Switch وألوان مخصصة، إصلاح شريط الشفافية والنمط، هيرو أندرويد بحركة الحساس وشاشة مصغّرة، إخفاء اختصارات الكمبيوتر على أندرويد، إصلاح مزامنة التفعيل مع السيرفر",
+  "winUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.25/Business-OS-Desktop-SETUP-v1.1.25.exe",
+  "winSha256": "090d9efef334122d3cbdf0173cadf8da07516373a3d96605a9efe1be49d54f65",
+  "winName": "Business-OS-Desktop-SETUP-v1.1.25.exe",
+  "androidUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.25/Business-OS-Android-v1.1.25.apk",
+  "androidSha256": "de598ac80363c449f342c8f4b2597bf629a13735085808764b3d9f88aefca7b1"
 }
