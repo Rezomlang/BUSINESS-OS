@@ -1,9 +1,9 @@
 {
   "version": "1.1.30",
   "notes": "حسابات وباسكي وفريق TEAMS، أدمن بلا قيود وباقة BUSINESS، تقارير سنوات، خصم إضافي وأرقام NO، طباعة Receipt 80mm، جرد جماعي ومسودات تلقائية، ثيمات أوفلاين.",
-  "winUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.30/Business-OS-Desktop-SETUP-v1.1.30.exe",
+  "winUrl": "https://bot.rezomlang.workers.dev/dl/win",
   "winSha256": "0e1dd74189fa0dfa1df422107bbfc2af2599667ccc3e338a85dc3fc4316d8a2f",
   "winName": "Business-OS-Desktop-SETUP-v1.1.30.exe",
-  "androidUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.30/Business-OS-Android-v1.1.30.apk",
+  "androidUrl": "https://bot.rezomlang.workers.dev/dl/android",
   "androidSha256": "4cd21f98a193c0be63f40bbb98d010f3d1d972d4810c8549fcd82d821de2ffbe"
 }
