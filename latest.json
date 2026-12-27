@@ -1,9 +1,9 @@
 {
-  "version": "1.1.25",
-  "notes": "كود التفعيل مخفي بزر عين، زر اشتراك دوّار بألوان الثيم بلا ذهبي، إغلاق بوابة المساحات على الباقات غير المسموحة، إعدادات موحّدة في صفحة واحدة بلا تكرار، دبوس ومفاتيح Switch وألوان مخصصة، إصلاح شريط الشفافية والنمط، هيرو أندرويد بحركة الحساس وشاشة مصغّرة، إخفاء اختصارات الكمبيوتر على أندرويد، إصلاح مزامنة التفعيل مع السيرفر",
-  "winUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.25/Business-OS-Desktop-SETUP-v1.1.25.exe",
-  "winSha256": "090d9efef334122d3cbdf0173cadf8da07516373a3d96605a9efe1be49d54f65",
-  "winName": "Business-OS-Desktop-SETUP-v1.1.25.exe",
-  "androidUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.25/Business-OS-Android-v1.1.25.apk",
-  "androidSha256": "de598ac80363c449f342c8f4b2597bf629a13735085808764b3d9f88aefca7b1"
+  "version": "1.1.30",
+  "notes": "حسابات وباسكي وفريق TEAMS، أدمن بلا قيود وباقة BUSINESS، تقارير سنوات، خصم إضافي وأرقام NO، طباعة Receipt 80mm، جرد جماعي ومسودات تلقائية، ثيمات أوفلاين.",
+  "winUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.30/Business-OS-Desktop-SETUP-v1.1.30.exe",
+  "winSha256": "08927c49065845b523d8807242574b29a3e87300bb66c916c4fd19a88186df64",
+  "winName": "Business-OS-Desktop-SETUP-v1.1.30.exe",
+  "androidUrl": "https://github.com/Rezomlang/BUSINESS-OS/releases/download/v1.1.30/Business-OS-Android-v1.1.30.apk",
+  "androidSha256": "2aff89a70e39e9bdee2bdc2ca3d5f08d3feb0fa45425150424e05cc65f616e34"
 }
