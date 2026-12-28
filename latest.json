@@ -1,9 +1,9 @@
 {
-  "version": "1.1.30",
-  "notes": "حسابات وباسكي وفريق TEAMS، أدمن بلا قيود وباقة BUSINESS، تقارير سنوات، خصم إضافي وأرقام NO، طباعة Receipt 80mm، جرد جماعي ومسودات تلقائية، ثيمات أوفلاين.",
+  "version": "1.1.31",
+  "notes": "إصلاحات حرجة: توحيد رقم الإصدار في كل الواجهة، قفل حقيقي عند تسجيل الخروج، صلاحيات خادم ملزمة للموظفين، إصلاح APK أندرويد الناقص، أذان أوفلاين في الخلفية بعد إغلاق التطبيق وإعادة التشغيل، اهتزاز وحالة بطارية/منبهات دقيقة في الإعدادات.",
   "winUrl": "https://bot.rezomlang.workers.dev/dl/win",
-  "winSha256": "0e1dd74189fa0dfa1df422107bbfc2af2599667ccc3e338a85dc3fc4316d8a2f",
-  "winName": "Business-OS-Desktop-SETUP-v1.1.30.exe",
+  "winSha256": "30b11911d57495600c779963091e97f58510358aec1c11fca0e9ac0e062dfaa2",
+  "winName": "Business-OS-Desktop-SETUP-v1.1.31.exe",
   "androidUrl": "https://bot.rezomlang.workers.dev/dl/android",
-  "androidSha256": "4cd21f98a193c0be63f40bbb98d010f3d1d972d4810c8549fcd82d821de2ffbe"
+  "androidSha256": "0b26d6fef2e670dd445682254e16ca441e7a86f70247a6c1137f4b5a79b9309a"
 }
