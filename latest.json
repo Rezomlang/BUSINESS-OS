@@ -1,9 +1,9 @@
 {
-  "version": "1.3.0",
-  "notes": "تحديث جديد: واجهة أنظف وأوضح، قسم «مفاتيحك» لإدارة الاشتراك والأجهزة، إعدادات منظمة، وتحسينات في الأمان والسرعة.",
+  "version": "1.3.1",
+  "notes": "تحديث جديد: تحسينات في إدارة الحساب والأجهزة، واجهة أنظف، واستقرار عام.",
   "winUrl": "https://bot.rezomlang.workers.dev/dl/win",
-  "winSha256": "ab38ee500e0c94cb113ed777ebeba944751fac564fa519d86014d0885749336a",
-  "winName": "Business-OS-Desktop-SETUP-v1.3.0.exe",
+  "winSha256": "715540ba760e575915cd6237812ac5e2d4160c42e799eb39f31d6cac28de8751",
+  "winName": "Business-OS-Desktop-SETUP-v1.3.1.exe",
   "androidUrl": "https://bot.rezomlang.workers.dev/dl/android",
-  "androidSha256": "166e6040348e20caf816d45d101d0336173447be1e1d3229f7726295e35a92d1"
+  "androidSha256": "be9289c86ab02e8498bb2b673acc35ea372682fa75fa90b2a9ad269a535ffb7b"
 }
