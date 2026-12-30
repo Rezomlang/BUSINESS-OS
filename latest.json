@@ -1,9 +1,9 @@
 {
-  "version": "1.3.1",
-  "notes": "تحديث جديد: تحسينات في إدارة الحساب والأجهزة، واجهة أنظف، واستقرار عام.",
+  "version": "1.4.0",
+  "notes": "تحديث جديد: مساعد ذكي يعمل دون إنترنت داخل التطبيق — اكتب طلبك بالعامية أو استخدم أوامر / للجرد والبيع والمشتريات والاستعلامات، مع اقتراحات تناسب الصفحة اللي انت فيها ومساعدة فورية في أي خطوة.",
   "winUrl": "https://bot.rezomlang.workers.dev/dl/win",
-  "winSha256": "715540ba760e575915cd6237812ac5e2d4160c42e799eb39f31d6cac28de8751",
-  "winName": "Business-OS-Desktop-SETUP-v1.3.1.exe",
+  "winSha256": "bca9641e7fe4c744d477ff2c48788f0418fbae3189cde471dc454df15f898df4",
+  "winName": "Business-OS-Desktop-SETUP-v1.4.0.exe",
   "androidUrl": "https://bot.rezomlang.workers.dev/dl/android",
-  "androidSha256": "be9289c86ab02e8498bb2b673acc35ea372682fa75fa90b2a9ad269a535ffb7b"
+  "androidSha256": "83b89413a0d563cca5f614cff342f84b909b69cfa1dd5c97974d9d465083efa2"
 }
