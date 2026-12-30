@@ -1,9 +1,9 @@
 {
-  "version": "1.4.1",
-  "notes": "تحديث جديد: تحسينات عامة في الاستقرار والأداء، وإصلاحات مهمة لإدارة الحسابات والاشتراكات من لوحة التحكم.",
+  "version": "1.4.5",
+  "notes": "تحديث جديد: وضعان للعمل (محل صغير ومكتب وفريق)، طقس متحرك دقيق حسب الحالة الحقيقية، سبورة احترافية بقوالب وصور وحفظ احتياطي، إصلاحات أندرويد (قائمة منتصف الشاشة وكروت الستريك)، ومقياس ضغط التطبيق في شريط الحالة.",
   "winUrl": "https://bot.rezomlang.workers.dev/dl/win",
-  "winSha256": "8c9a9f50ebd9bd6a684f5d46cdb8d7b21d1bd3195b9917b1a2fe08411d00d2e7",
-  "winName": "Business-OS-Desktop-SETUP-v1.4.1.exe",
+  "winSha256": "72fb78fe09ae5b5f252ccc273aeaa2ff73fae3a14f0cccbcbc4a5d2ca91b01",
+  "winName": "Business-OS-Desktop-SETUP-v1.4.5.exe",
   "androidUrl": "https://bot.rezomlang.workers.dev/dl/android",
-  "androidSha256": "6e0bf7aa39e1a3127d50c324c53d6646474305e5f05fd4ca963558b34e5e26d8"
+  "androidSha256": "983607dfc0bd11674233d66e392cc195e53a3288f5c737f4256d79ea457ee7d6"
 }
