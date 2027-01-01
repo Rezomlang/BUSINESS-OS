@@ -1,9 +1,9 @@
 {
-  "version": "1.4.11",
-  "notes": "تحديث مهم للفواتير والنسخ الاحتياطي والسبورة: إصلاح الفاتورة ذات الخصم الإضافي والمحاولة المعلقة، عرض الخصم في المراجعة والإجمالي، إصلاح النسخ الاحتياطي مع الفواتير المخصومة واللوحات الكبيرة، عدم تغيير المدفوع تلقائيًا عند تعديل الفاتورة، سبورة بأدوات كاملة وواضحة، إصلاحات أندرويد للقائمة والستريك، الجرد حتى 10000 صنف، والرصيد الافتتاحي للمورد عند إنشاء الحساب.",
+  "version": "1.4.14",
+  "notes": "واجهة Mac-style لويندوز وiPhone-style لأندرويد، زر LANG مناسب للشاشات، باقات واشتراكات محدثة، دفع وإثبات تحويل، روابط إعدادات مباشرة، ومساحات عمل معزولة.",
   "winUrl": "https://bot.rezomlang.workers.dev/dl/win",
-  "winSha256": "8cb95a53dcb905952141b85c24d5ae71ff526a834437296197168aa4d9b7b47b",
-  "winName": "Business-OS-Desktop-SETUP-v1.4.11.exe",
+  "winSha256": "CAEE4694A8F159694CCE95DF42EED29CC5A50BE2FCD5494558A25C145DB6AF84",
+  "winName": "Business-OS-Desktop-SETUP-v1.4.14.exe",
   "androidUrl": "https://bot.rezomlang.workers.dev/dl/android",
-  "androidSha256": "735ba806c8159d07756c05d1f9de159b3a4548c080becf70fdd57b8d262b622c"
+  "androidSha256": "65FA8DD0A12E8A60D6BDB1C1407DCE0A0BF4B6645D7CEC203E23AACBC490BC92"
 }
